@@ -21,7 +21,9 @@ class SocialMediaAgent:
         self.models = [
             "gemini-3.5-flash",
             "gemini-2.5-flash",
-            "gemini-3-flash"
+            "gemini-3-flash",
+            "gemini-2.0-flash",
+            "gemini-1.5-flash"
         ]
 
     def set_api_key(self, api_key: str):

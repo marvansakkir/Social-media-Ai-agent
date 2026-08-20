@@ -1,11 +1,35 @@
 import os
 import json
 import sys
+# Resolve absolute path to the directory containing this script
+current_dir = os.path.dirname(os.path.abspath(__file__))
+env_path = os.path.join(current_dir, ".env")
+
 try:
     from dotenv import load_dotenv
-    load_dotenv()
-except ImportError:
+    load_dotenv(dotenv_path=env_path)
+except Exception:
     pass
+
+# Manual fallback parser in case dotenv is missing/stale (BOM-safe)
+if not os.environ.get("GEMINI_API_KEY") and os.path.exists(env_path):
+    try:
+        with open(env_path, "r", encoding="utf-8-sig") as f:
+            for line in f:
+                line = line.strip()
+                if line and not line.startswith("#") and "=" in line:
+                    k, v = line.split("=", 1)
+                    val = v.strip().strip("'").strip('"')
+                    key = k.strip().replace('\ufeff', '').replace('\xef\xbb\xbf', '')
+                    os.environ[key] = val
+    except Exception:
+        pass
+
+# Strip BOM from any existing environment keys (loaded by python-dotenv or system)
+for key in list(os.environ.keys()):
+    if '\ufeff' in key or '\xef\xbb\xbf' in key:
+        clean_key = key.replace('\ufeff', '').replace('\xef\xbb\xbf', '')
+        os.environ[clean_key] = os.environ[key]
 
 from agent import SocialMediaAgent
 
