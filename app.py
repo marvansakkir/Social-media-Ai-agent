@@ -63,9 +63,10 @@ st.markdown("""
     
     /* Active Link sidebar style (Plum / Rose theme) */
     section[data-testid="stSidebar"] button[kind="primary"] {
-        background-color: #FBE9E3 !important;
-        border: 1px solid rgba(232, 93, 63, 0.15) !important;
-        color: #E85D3F !important;
+        background-color: #E85D3F !important;
+        background: #E85D3F !important;
+        border: 1px solid #E85D3F !important;
+        color: #FFFFFF !important;
         font-weight: 700 !important;
         text-align: left !important;
         justify-content: flex-start !important;
@@ -75,6 +76,10 @@ st.markdown("""
         transform: none !important;
         width: 100% !important;
         font-family: 'Plus Jakarta Sans', sans-serif !important;
+    }
+    section[data-testid="stSidebar"] button[kind="primary"] p,
+    section[data-testid="stSidebar"] button[kind="primary"] span {
+        color: #FFFFFF !important;
     }
     
     /* Inactive Link sidebar style (Muted slate style) */
