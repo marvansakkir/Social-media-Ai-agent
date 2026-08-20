@@ -1,0 +1,23 @@
+# Security: Ignore API keys and local environment files
+.env
+
+# Python build/cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Streamlit config and data exports
+.streamlit/
+content_calendar.json
+content_calendar.md
+social_media_calendar.json
+social_media_calendar.csv
+social_media_calendar.md

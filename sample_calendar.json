@@ -1,0 +1,67 @@
+{
+  "posting_calendar": [
+    {
+      "day": "Monday",
+      "time": "09:00 AM",
+      "platform": "LinkedIn",
+      "content_theme": "Solar energy benefits and ROI",
+      "post_idea": "An educational analysis comparing initial solar panel investment versus long-term energy savings.",
+      "caption": "Is solar energy a cost or a smart investment? ☀️\n\nMany homeowners hesitate at the upfront price of solar panels, but the numbers tell a different story. In most regions, solar installations achieve complete return on investment (ROI) within 6 to 8 years.\n\nAfter that break-even point, you are generating virtually free energy, shielding yourself from utility rate inflation, and adding standard equity value to your property. It's a double win for both your wallet and the planet.\n\nWhat is your biggest question when it comes to switching to solar? Let us know in the comments!",
+      "hashtags": ["SolarEnergy", "CleanTech", "SmartInvestment", "Sustainability", "EcoSpark"]
+    },
+    {
+      "day": "Tuesday",
+      "time": "12:30 PM",
+      "platform": "Twitter/X",
+      "content_theme": "Easy daily sustainability tips",
+      "post_idea": "A quick, actionable tip for reducing phantom power draws in homes.",
+      "caption": "Did you know that 'vampire appliances' drain electricity even when switched off? 🔌 Standby power accounts for roughly 5-10% of household energy bills.\n\nQuick tip: Connect your TV and computer setups to smart power strips that automatically cut power when not in use. Save money effortlessly!",
+      "hashtags": ["EnergyEfficiency", "EcoFriendly", "SmartHome", "GoGreen"]
+    },
+    {
+      "day": "Wednesday",
+      "time": "04:00 PM",
+      "platform": "Instagram",
+      "content_theme": "EcoSpark product showcases (smart home integration)",
+      "post_idea": "A visually engaging concept showing how smart home panels manage daily energy distribution.",
+      "caption": "Meet the brain of your modern eco-home. 🧠✨\n\nOur smart panel integration displays real-time energy flow—diverting solar power to your appliances when the sun is high, storing it in backup batteries, and feeding clean energy back into the grid.\n\nSwipe left to see how simple it is to control your home's ecosystem from your mobile device! 📲👇",
+      "hashtags": ["SmartHome", "CleanEnergy", "HomeAutomation", "EcoDesign", "EcoSpark"]
+    },
+    {
+      "day": "Thursday",
+      "time": "10:00 AM",
+      "platform": "LinkedIn",
+      "content_theme": "Busting common renewable energy myths",
+      "post_idea": "A myth-busting post address whether solar panels work in cold or cloudy climates.",
+      "caption": "Myth: Solar panels only work in sunny, warm climates. 🌨️\n\nFact: Solar panels function on light, not heat. In fact, like most electronic devices, solar panels actually run more efficiently in cooler temperatures. \n\nEven in cloudy regions like Germany and the Pacific Northwest, solar systems generate significant amounts of power. Don't let regional weather hold back your clean energy journey!\n\nRead our latest analysis on solar performance across climates in our bio.",
+      "hashtags": ["RenewableEnergy", "SolarMyths", "CleanTech", "EcoEducation"]
+    },
+    {
+      "day": "Friday",
+      "time": "02:00 PM",
+      "platform": "Twitter/X",
+      "content_theme": "Solar energy benefits and ROI",
+      "post_idea": "A stats-driven tweet highlighting utility rate inflation versus solar cost stability.",
+      "caption": "Average utility rates rise by 3-4% annually, leaving you at the mercy of the grid. 📈\n\nWith solar panels, you lock in your energy generation cost for the next 25+ years. Predictable bills, zero inflation. It’s time to own your power source. ⚡️",
+      "hashtags": ["EnergySavings", "FinancialFreedom", "CleanEnergy"]
+    },
+    {
+      "day": "Saturday",
+      "time": "11:00 AM",
+      "platform": "Instagram",
+      "content_theme": "Easy daily sustainability tips",
+      "post_idea": "Weekend challenge prompting users to adopt one eco-friendly habit.",
+      "caption": "Weekend Challenge: Pick ONE habit to upgrade this week! 🌿\n\n1️⃣ Swap one drive with a walk or bike ride.\n2️⃣ Wash clothes in cold water (saves 90% of washing machine energy).\n3️⃣ Switch to reusable produce bags.\n\nWhich one are you committing to? Drop a 1, 2, or 3 below! 👇",
+      "hashtags": ["EcoFriendly", "GreenLiving", "SustainabilityTips", "ZeroWaste", "EcoSpark"]
+    },
+    {
+      "day": "Sunday",
+      "time": "06:00 PM",
+      "platform": "LinkedIn",
+      "content_theme": "EcoSpark product showcases (smart home integration)",
+      "post_idea": "A weekly wrap-up highlighting a successful customer installation story.",
+      "caption": "Customer Spotlight Sunday 🌟\n\nMeet Sarah, a homeowner from Colorado who integrated EcoSpark smart home systems and rooftop solar panels last year. \n\nHer result? A 75% reduction in grid reliance and a net energy credit on her utility bill last month. Sarah's home now operates as a mini power station.\n\nThinking about power independence? Let us build your custom energy layout.",
+      "hashtags": ["SolarPower", "EnergyIndependence", "SmartHome", "SustainableBusiness", "EcoSpark"]
+    }
+  ]
+}
